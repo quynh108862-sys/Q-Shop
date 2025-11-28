@@ -1,0 +1,251 @@
+/*toàn trang*/
+body {
+  background-color: white;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Header */
+.j-shop-header {
+  background-color: transparent;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.navbar-nav .nav-link {
+  color: #333;
+  margin: 0 15px;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #b1935e;
+}
+
+/* Header icon */
+.header-icons i {
+  font-size: 1.2rem;
+  color: #333;
+}
+.header-icons i:hover {
+  color: #b1935e;
+}
+
+/* Section titles */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  color: #1a1a1a;
+}
+
+/* Hình ảnh */
+img {
+  border-radius: 5px;
+}
+
+/* Nút chính */
+button, .btn {
+  background-color: #b1935e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background-color: #a08250;
+}
+
+/* Our Story */
+.play-video-btn {
+  position: absolute;
+  top: 75%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  color: white;
+  background-color: #b1935e;
+  padding: 15px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.play-video-text {
+  position: absolute;
+  top: 85%;
+  left: 72%;
+  transform: translate(-50%, -50%);
+  color: #333;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Trusted by leading companies */
+.Trusted {
+  background-color: transparent;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.Trusted h1 {
+  margin-bottom: 40px;
+}
+
+.Trusted h3 {
+  color: #444;
+  font-weight: 500;
+}
+
+/* Testimonials */
+.testimonials-section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.testimonial-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.testimonial-card h5 {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.role {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.plus-grid {
+  position: absolute;
+  right: 15px;
+  bottom: 10px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.sub-photos img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.nav-btn {
+  background-color: #b1935e;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nav-btn.white {
+  background-color: white;
+  border: 1px solid #b1935e;
+  color: #b1935e;
+}
+
+/* Join J-Shop’s Family */
+.Join {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.subscribe-section {
+  margin-top: 20px;
+}
+
+.email-input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  width: 280px;
+  border-radius: 5px;
+}
+
+.join-btn {
+  background-color: #b1935e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.join-btn:hover {
+  background-color: #9e8447;
+}
+
+/* Our Blogs */
+.Our {
+  background-color: transparent;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.Our img {
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.Our h1 {
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+
+.Our h2, .Our h3 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-top: 10px;
+}
+
+.Our p {
+  color: #555;
+}
+
+/* Footer */
+footer, .container.text-center:last-child {
+  background-color: transparent;
+  padding: 60px 0;
+  border-top: 1px solid #ddd;
+}
+
+footer h1, footer h2, footer h3, footer h4 {
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+footer p {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+/* Responsive chỉnh */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  .testimonial-card {
+    padding: 20px;
+  }
+  .sub-photos img {
+    width: 50px;
+    height: 50px;
+  }
+}
